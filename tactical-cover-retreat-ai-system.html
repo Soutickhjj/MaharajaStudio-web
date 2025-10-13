@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tactical Cover & Retreat AI System - Maharaja Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-transparent">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Maharaja Studio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="documentation.html"><i class="fas fa-book me-1"></i>Documentation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="support.html"><i class="fas fa-life-ring me-1"></i>Support</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i>Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header text-center text-white">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Tactical Cover & Retreat AI System</h1>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <div class="card p-4 p-md-5">
+                    <div class="d-flex justify-content-center gap-2 mb-4">
+                        <a href="https://assetstore.unity.com/publishers/120284" class="btn btn-primary"><i class="fas fa-shopping-cart me-2"></i>View on Asset Store</a>
+                        <a href="tactical-cover-retreat-ai-system-docs.html" class="btn btn-secondary"><i class="fas fa-book me-2"></i>View Documentation</a>
+                    </div>
+                    <img src="assets/Images/Tactical_Cover_&_Retreat_AI_System.png" class="img-fluid mb-4" alt="Tactical Cover & Retreat AI System">
+                    
+                    <h2>Tactical Cover & Retreat AI System</h2>
+                    <p>Elevate your AI from simple pawns to intelligent survivors. Tired of AI that stands in the open, runs in predictable patterns, or fails to understand the tactical layout of your level? Tactical Cover & Retreat AI System is the ultimate, high-performance solution for creating enemies that think, react, and use the environment to their advantage.</p>
+                    <p>Built from the ground up for performance and extensibility, this system allows your AI agents to dynamically scan their surroundings, evaluate dozens of potential hiding spots against a rich set of tactical criteria, and execute intelligent retreats. Whether you're making a fast-paced FPS, a tense stealth game, or a strategic squad-based shooter, this asset provides the brain your AI has been missing.</p>
+                    <p><a href="https://youtu.be/8OJs46UFPCI">Click here for the YouTube Video Trailer.</a></p>
+                    <p><a href="tactical-cover-retreat-ai-system-docs.html">Click here for the full documentation.</a></p>
+
+                    <h3>Key Features</h3>
+                    
+                    <h4>✅ High-Performance Asynchronous Core</h4>
+                    <p><strong>Blazing Fast:</strong> Utilizes Unity's Jobs System and Burst Compiler to perform thousands of calculations on worker threads, ensuring silky-smooth performance with minimal impact on your main thread. Your game won't stutter, even with dozens of agents searching for cover simultaneously.</p>
+                    <p><strong>Synchronous Fallback:</strong> A simple, single-threaded mode is also included, perfect for debugging, simpler projects, or for understanding the core logic without dependencies.</p>
+
+                    <h4>✅ Advanced Tactical Scoring System</h4>
+                    <p>The heart of the system is a modular, weight-based scoring engine. You don't just find a hidden spot; you find the best spot. Combine and weight over 20 unique scorers to define your AI's personality:</p>
+                    <ul>
+                        <li><strong>Visibility & FOV:</strong> Is the spot truly hidden from the player's line of sight and field of view?</li>
+                        <li><strong>Path Safety:</strong> The system doesn't just check the destination; it analyzes the entire path, penalizing or disqualifying routes that are exposed to enemy fire.</li>
+                        <li><strong>Ambush Potential:</strong> Prefers spots that are hidden from the player's current location but have a clear line of sight to where the player was, perfect for setting traps.</li>
+                        <li><strong>Directional Cover:</strong> Understands how to use cover, preferring spots where the cover is correctly oriented between the agent and the threat.</li>
+                        <li><strong>Crossfire & Flanking:</strong> Encourages agents to create tactical advantages by positioning themselves at optimal angles relative to their allies.</li>
+                        <li><strong>Threat Avoidance:</strong> AI develops a "memory" of dangerous areas using a dynamic Threat Map, learning to avoid locations where players were recently spotted.</li>
+                        <li><strong>And many more:</strong> Proximity penalties, hazard avoidance, objective proximity, team proximity, cover height, and even player path prediction!</li>
+                    </ul>
+
+                    <h4>✅ Modular & Extensible Framework</h4>
+                    <p><strong>ScriptableObject-Based:</strong> The entire system is driven by ScriptableObjects. Simply drag and drop Providers (to generate spots) and Scorers (to evaluate them) into a list in the Hiding Settings asset.</p>
+                    <p><strong>Create Your Own Logic:</strong> The system is incredibly easy to extend. Create your own HideSpotProviderSO or HideSpotScorerSO to implement unique AI behaviors specific to your game—no need to modify the core code.</p>
+
+                    <h4>✅ Designer-Friendly Workflow</h4>
+                    <p>Empower your level designers to guide the AI without writing a single line of code:</p>
+                    <ul>
+                        <li><strong>Tactical Zones:</strong> Draw volumes in your scene to designate areas for specific purposes (Defensive, Overwatch, Ambush, FlankRoute). The AI can be configured to prioritize finding cover within these zones.</li>
+                        <li><strong>Cover Nodes:</strong> Place simple CoverNode components to manually mark high-quality cover spots and define the exact direction of safety.</li>
+                        <li><strong>Hazards:</strong> Define dangerous areas (like fire or open ground) that the AI will intelligently avoid.</li>
+                    </ul>
+
+                    <h4>✅ Powerful Debug Visualizer</h4>
+                    <p><strong>See What the AI is Thinking:</strong> An incredibly detailed in-editor gizmo system shows you everything in real-time.</p>
+                    <p><strong>Visualize:</strong> Candidate spots (color-coded by visibility), the chosen best spot, lines of sight, player FOV cones, peek locations, and individual candidate scores. Stop guessing and start seeing exactly why your AI makes its decisions.</p>
+
+                    <h3>How It Works: A 3-Step Process</h3>
+                    <ol>
+                        <li><strong>Generate:</strong> A set of Providers (e.g., AutomaticCoverProvider, BehindObstacleProvider, TacticalZoneProvider) generate a list of potential hiding spots around the agent.</li>
+                        <li><strong>Score:</strong> The powerful Scoring Engine evaluates every single candidate against your customized list of weighted Scorers.</li>
+                        <li><strong>Execute:</strong> The agent is given the single best-scoring spot and moves towards it using a pre-calculated, safety-checked NavMesh path.</li>
+                    </ol>
+                    
+                    <h3>What's Included?</h3>
+                    <h4>10+ Hide Spot Providers:</h4>
+                    <ul>
+                        <li>Including Automatic (no-tagging required), Cover Nodes, Behind Obstacles, Tactical Zones, NavMesh Rings, Shadow-based, Vertical Layers (for multi-floor buildings), and more.</li>
+                    </ul>
+                    <h4>20+ Tactical Scorers:</h4>
+                    <ul>
+                        <li>Covering everything from basic visibility and distance to advanced concepts like Ambush Potential, Path Safety, Crossfire Analysis, Player Path Prediction, and Hazard Avoidance.</li>
+                    </ul>
+                    <h4>Core Systems:</h4>
+                    <ul>
+                        <li>The robust asynchronous (Jobs/Burst) and synchronous hiding system controllers.</li>
+                    </ul>
+                    <h4>Helper Components:</h4>
+                    <ul>
+                        <li>TacticalZone, CoverNode, Hazard, and VolumetricCover for easy level markup.</li>
+                    </ul>
+                    <h4>AI Services:</h4>
+                    <ul>
+                        <li>PlayerTrackerService (for velocity prediction) and ThreatMapService (for AI memory).</li>
+                    </ul>
+                    <h4>Plus:</h4>
+                    <ul>
+                        <li>Full C# Source Code: Well-documented and cleanly written for easy understanding and modification.</li>
+                        <li>Example Scene: A comprehensive demo showcasing setup and various features in action.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Maharaja Studio. All Rights Reserved.</p>
+            <div class="social-icons mt-3">
+                <a href="https://youtube.com/@king_of_games-l9e?si=EleZSFthz6ZBPPao" class="text-white me-3"><i class="fab fa-youtube fa-lg"></i></a>
+                <a href="https://discord.gg/BjeK6zut" class="text-white me-3"><i class="fab fa-discord fa-lg"></i></a>
+                <a href="mailto:maharajastudiocustomerservice@gmail.com" class="text-white"><i class="fas fa-envelope fa-lg"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

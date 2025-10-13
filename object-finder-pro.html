@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Finder Pro - Maharaja Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-transparent">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Maharaja Studio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="documentation.html"><i class="fas fa-book me-1"></i>Documentation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="support.html"><i class="fas fa-life-ring me-1"></i>Support</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html"><i class="fas fa-envelope me-1"></i>Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header text-center text-white">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Object Finder Pro</h1>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <div class="card p-4 p-md-5">
+                    <div class="d-flex justify-content-center gap-2 mb-4">
+                        <a href="https://assetstore.unity.com/packages/tools/utilities/object-finder-pro-329676" class="btn btn-primary"><i class="fas fa-shopping-cart me-2"></i>View on Asset Store</a>
+                        <a href="object-finder-pro-docs.html" class="btn btn-secondary"><i class="fas fa-book me-2"></i>View Documentation</a>
+                    </div>
+                    <img src="assets/Images/ObjectFinderPro.jpg" class="img-fluid mb-4" alt="Object Finder Pro">
+                    <h2>Object Finder Pro</h2>
+<p>Object Finder Pro is a professional-grade Unity Editor tool that helps you instantly locate any GameObject or asset in your project. It’s designed for speed, precision, and usability, ensuring you spend less time searching and more time creating.</p>
+<p>Tired of wasting time digging through complex hierarchies and project folders? Object Finder Pro transforms how you work by turning your project into a searchable database. With its asynchronous, non-blocking engine, it handles even the largest projects with ease, delivering the exact results you need, right when you need them.</p>
+<h3>What's New in Version 2.0?</h3>
+<p>Version 2.0 is a massive leap forward, introducing powerful new search paradigms and deep customization to make Object Finder Pro an even more indispensable part of your workflow.</p>
+<ul>
+    <li><strong>New Flexible Search Modes:</strong> Take control with Fuzzy Search to find typo-tolerant, relevance-sorted matches, and Exact Match for precise, case-insensitive lookups.</li>
+    <li><strong>Targeted Hierarchy Search:</strong> A new "In Root GameObject" scope allows you to confine searches to a specific object and its children—perfect for instantly finding bones in a complex skeleton or parts of a specific prefab instance.</li>
+    <li><strong>Deep Customization via the Settings Window:</strong> A new settings panel (accessible via a gear icon) allows you to set a default preset, manage and rename favorites, simplify the UI by hiding features you don't use, and access quick guides in a new Help tab.</li>
+    <li><strong>Enhanced Performance & UI:</strong> Search results now appear in real-time as they are found. We've also added full keyboard navigation to the Folder Selector, Component Selector, and Filter windows for a faster, mouse-free workflow.</li>
+</ul>
+<h3>Key Features</h3>
+<h4>The Smart Search Powerhouse: Go Beyond Simple Names</h4>
+<p>Enable "Smart Search" to unlock a powerful query language that lets you inspect your project with unparalleled precision. This is the ultimate tool for debugging, analysis, and complex filtering.</p>
+<ul>
+    <li><strong>Filter by Any Public Component Property:</strong> The standout feature. Find objects based on the live values of their components.
+        <ul>
+            <li>Example: <code>comp(Light).intensity:>5</code> finds all lights with an intensity greater than 5.</li>
+            <li>Example: <code>comp(Rigidbody).mass:>=10</code> finds all Rigidbodies with a mass of 10 or more.</li>
+        </ul>
+    </li>
+    <li><strong>Advanced Keyword Filtering:</strong> Use a full suite of keywords for precise control:
+        <ul>
+            <li>Numeric: <code>polycount:</code>, <code>memsize:</code>, <code>texwidth:</code>, <code>childcount:</code> (with operators >, <, =)</li>
+            <li>Standard: <code>type:</code>, <code>tag:</code>, <code>layer:</code>, <code>script:</code>, <code>active:</code></li>
+        </ul>
+    </li>
+    <li><strong>Intuitive Logic:</strong> Use commas for OR logic (e.g., <code>tag:Player,Enemy</code>) and a hyphen for negative searches (e.g., <code>rock -moss</code>).</li>
+    <li><strong>Acronym Matching:</strong> Quickly find objects by typing acronyms (e.g., <code>pc</code> → <code>PlayerController</code>).</li>
+    <li><strong>Negative Search:</strong> Exclude results by prefixing any term or keyword with a hyphen (<code>-</code>). This powerful feature works on names, tags, types, or any other filter.
+        <ul>
+            <li>Example (by name): <code>vehicle -car</code> will find items named "truck" or "motorcycle" but will exclude "red car".</li>
+            <li>Example (by keyword): <code>tag:Enemy -layer:Water</code> finds all objects tagged as "Enemy" that is not on the layer Water.</li>
+        </ul>
+    </li>
+</ul>
+<h4>Professional-Grade Search Workflows</h4>
+<ul>
+    <li><strong>Find All References:</strong> Find every single usage of a component instance or asset. It searches scenes, prefabs, and ScriptableObjects to locate all references, making refactoring and debugging safe and easy.</li>
+    <li><strong>Multi-Component Filter:</strong> Find GameObjects that have a specific list of components attached (e.g., find all objects with a Rigidbody AND an AudioSource).</li>
+    <li><strong>Component Signature Filter:</strong> Go one step further and find GameObjects that have an exact set of components—no more, no less—perfect for verifying object templates.</li>
+    <li><strong>Search Unloaded Scenes:</strong> Instantly search any scene in your project without the time-consuming process of opening it first.</li>
+</ul>
+<h4>Extensible via a Powerful Custom Filter API</h4>
+<p>Go beyond the built-in options by creating your own highly specific search logic. The Custom Filter API is designed for professional studios and power users who need to enforce project-specific rules or debug complex scenarios.</p>
+<ul>
+    <li><strong>Write Your Own Logic:</strong> For unique search needs, simply create a new C# script that inherits from the <code>CustomFilterBase</code> class.</li>
+    <li><strong>35+ Pre-Built Filters Included:</strong> Hit the ground running with a massive library of over 35 ready-to-use filters with full source code. These serve as perfect examples and solve dozens of common, real-world problems right out of the box (e.g., find animators without controllers, static objects with rigidbodies, etc.).</li>
+    <li><strong>ScriptableObject-Based Architecture:</strong> Each filter is a ScriptableObject, allowing you to create and save multiple pre-configured instances for any situation.</li>
+</ul>
+<h3>Core Features & Quality of Life</h3>
+<ul>
+    <li><strong>Blazing-Fast Async Engine:</strong> The Unity Editor never freezes. Searches run in the background with a progress bar, keeping you productive.</li>
+    <li><strong>Instant Results:</strong> Results populate the list in real-time, so you see matches as they're discovered.</li>
+    <li><strong>Scope Your Search:</strong> Search the current Scene, the entire Project, Both, an Unloaded Scene, or within a specific GameObject hierarchy. Use the Folder Selection Window to limit project searches to specific folders for lightning-fast results.</li>
+    <li><strong>Dynamic Results Filtering:</strong> Instantly filter your search results after they are displayed, without needing to search again.</li>
+    <li><strong>Detailed Preview & Stats Panel:</strong> Select a result to see an instant preview, component lists, vertex counts, memory usage, and more.</li>
+    <li><strong>Favorites & History:</strong> Save your most complex searches as favorites and access a complete history of recent queries. You can now rename favorites directly in the new Settings window.</li>
+    <li><strong>Fully Dockable UI:</strong> Integrates seamlessly into your existing Unity layouts.</li>
+</ul>
+<h3>Performance</h3>
+<p>Object Finder Pro’s search engine is heavily optimized. The first search in a large project may perform a one-time caching process to ensure maximum speed. All subsequent searches are virtually instant. The async engine guarantees the Unity Editor remains fluid and responsive at all times.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Maharaja Studio. All Rights Reserved.</p>
+            <div class="social-icons mt-3">
+                <a href="https://youtube.com/@king_of_games-l9e?si=EleZSFthz6ZBPPao" class="text-white me-3"><i class="fab fa-youtube fa-lg"></i></a>
+                <a href="https://discord.gg/BjeK6zut" class="text-white me-3"><i class="fab fa-discord fa-lg"></i></a>
+                <a href="mailto:maharajastudiocustomerservice@gmail.com" class="text-white"><i class="fas fa-envelope fa-lg"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
